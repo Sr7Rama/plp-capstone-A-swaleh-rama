@@ -1,0 +1,16 @@
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Raw source exports (keep large source files out of version control)
+data/*raw*.csv
+data/*source*.csv
+data/Brazilian*.csv
+
+# Notebook runtime files
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
