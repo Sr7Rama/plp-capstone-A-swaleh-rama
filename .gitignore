@@ -17,3 +17,7 @@ __pycache__/
 
 # Temporary Office/Excel lock files
 ~$*
+
+# Large local presentation recording (>100 MB GitHub limit)
+reports/recording_presentation/live_recording_presentation.mp4
+

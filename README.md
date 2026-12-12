@@ -30,6 +30,8 @@ The figures below are calculated from the cleaned order-item data and are descri
 
 See [reports/executive_summary.md](reports/executive_summary.md), [reports/executive_summary.pdf](reports/executive_summary.pdf), and [reports/stakeholder_summary.xlsx](reports/stakeholder_summary.xlsx) for the stakeholder outputs.
 
+**Presentation recording:** [Watch the live demo](reports/recording_presentation/live_recording_presentation.web.mp4).
+
 ## Tools and repository structure
 
 - Python, pandas, NumPy, SciPy, Matplotlib, Seaborn, SQLite, Jupyter, and openpyxl
@@ -50,7 +52,10 @@ plp-capstone-a-swaleh-rama/
     ├── executive_summary.pdf
     ├── dashboard.png
     ├── slides.pdf
-    └── stakeholder_summary.xlsx
+    ├── stakeholder_summary.xlsx
+    └── recording_presentation/
+        ├── index.html
+        └── live_recording_presentation.web.mp4
 ```
 
 **Live dashboard:** [Olist E-Commerce — Commercial & Logistics Performance](https://datastudio.google.com/reporting/acbe49d8-d3d2-4867-917b-17722c33058c). It includes KPI cards, a monthly GMV trend, category and state breakdowns, and date/state/payment filters. [dashboard.png](reports/dashboard.png) is the static visual.
